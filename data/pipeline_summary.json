@@ -1,0 +1,24 @@
+{
+  "api_collected": 500,
+  "kafka_published": 500,
+  "kafka_consumed": 500,
+  "pandera_valid": 495,
+  "pandera_invalid": 5,
+  "pandera_validation_test": {
+    "injected_test_records": 3,
+    "detected_test_records": 3,
+    "total_test_rule_violations": 18
+  },
+  "after_cleaning": 495,
+  "cleaning_duplicates_removed": 0,
+  "sqlite_stored_run_1": 495,
+  "sqlite_stored_run_2": 495,
+  "idempotency_verified": true,
+  "eda_rows_analyzed": 495,
+  "generated_figures": [
+    "/Users/yersultan777/Desktop/chicago-crimes-pipeline/figures/01_top_crime_types.png",
+    "/Users/yersultan777/Desktop/chicago-crimes-pipeline/figures/02_crimes_by_hour_and_arrest.png",
+    "/Users/yersultan777/Desktop/chicago-crimes-pipeline/figures/03_crime_time_heatmap.png",
+    "/Users/yersultan777/Desktop/chicago-crimes-pipeline/figures/04_chicago_crime_map.png"
+  ]
+}

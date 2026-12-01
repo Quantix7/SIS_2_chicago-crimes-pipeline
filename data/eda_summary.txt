@@ -1,0 +1,83 @@
+CHICAGO CRIMES PIPELINE - EXPLORATORY DATA ANALYSIS SUMMARY
+=================================================================
+Dataset Dimensions     : 495 rows x 23 columns
+Date Range             : 2026-11-22 03:31:00 to 2026-11-23 00:00:00
+Unique Crime Types     : 19
+Overall Arrest Rate    : 18.18%
+Domestic Incident Rate : 21.41%
+
+DATA TYPES:
+id                           str
+case_number                  str
+incident_date                str
+primary_type                 str
+description                  str
+location_description         str
+block                        str
+fbi_code                     str
+arrest                     int64
+domestic                   int64
+district                   int64
+ward                       int64
+community_area             int64
+year                       int64
+month                      int64
+hour                       int64
+day_of_week                  str
+time_of_day                  str
+latitude                 float64
+longitude                float64
+distance_from_loop_km    float64
+arrest_label                 str
+domestic_label               str
+
+NUMERICAL DESCRIPTIVE STATISTICS:
+       district     hour  latitude  longitude  distance_from_loop_km
+count   495.000  495.000   495.000    495.000                495.000
+mean     11.303   13.945    41.853    -87.670                 10.254
+std       7.198    6.049     0.085      0.062                  5.460
+min       1.000    0.000    41.651    -87.906                  0.324
+25%       5.000   10.000    41.775    -87.710                  6.705
+50%      11.000   15.000    41.871    -87.664                 10.321
+75%      17.000   19.000    41.912    -87.627                 13.972
+max      25.000   23.000    42.020    -87.527                 26.601
+
+TOP 10 CRIME TYPES:
+primary_type
+THEFT                  108
+BATTERY                103
+CRIMINAL DAMAGE         49
+MOTOR VEHICLE THEFT     45
+ASSAULT                 43
+BURGLARY                37
+CRIMINAL TRESPASS       23
+OTHER OFFENSE           21
+DECEPTIVE PRACTICE      21
+NARCOTICS               16
+
+TOP 10 INCIDENT LOCATIONS:
+location_description
+STREET                                    133
+APARTMENT                                  94
+RESIDENCE                                  50
+SIDEWALK                                   32
+DEPARTMENT STORE                           19
+SMALL RETAIL STORE                         18
+RESTAURANT                                 16
+PARKING LOT / GARAGE (NON RESIDENTIAL)     14
+GAS STATION                                12
+GROCERY FOOD STORE                         12
+
+TOP 10 POLICE DISTRICTS (GROUPED ANALYSIS):
+          incidents  arrest_rate_pct  avg_distance_km
+district                                             
+6                38            15.79            14.74
+1                37            13.51             1.56
+12               30            26.67             3.66
+25               28            17.86            11.55
+19               27            18.52             8.25
+3                26            11.54            12.73
+11               25            36.00             7.58
+18               24            29.17             2.69
+15               24            25.00            10.70
+2                24            16.67             8.10
